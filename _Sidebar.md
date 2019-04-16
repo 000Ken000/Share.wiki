@@ -1,5 +1,5 @@
 #GitHub学习指南
-- GitHub世界基础概念
+- [GitHub世界基础概念](https://github.com/000Ken000/HiGitHub/wiki/HelloGitHub)
 - Level1-存活级别攻略
 - Level2-进阶级别攻略
 - 配置GitHub消息提醒
