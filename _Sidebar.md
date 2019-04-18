@@ -1,8 +1,11 @@
-#GitHub学习指南
+#目录
+## GitHub学习指南
 - [GitHub世界基础概念](https://github.com/000Ken000/HiGitHub/wiki/HelloGitHub)
 - Level1-存活级别攻略
 - Level2-进阶级别攻略
 - 配置GitHub消息提醒
 - 配置GitBook
 -[结业项目仓库Wiki初始化&优雅使用]
+
+## [Simple-Life 简单生活](https://github.com/000Ken000/HiGitHub/wiki/Simple-Life)
 
