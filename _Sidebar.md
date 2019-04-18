@@ -1,4 +1,4 @@
-#目录
+# 目录
 ## GitHub学习指南
 - [GitHub世界基础概念](https://github.com/000Ken000/HiGitHub/wiki/HelloGitHub)
 - Level1-存活级别攻略
