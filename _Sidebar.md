@@ -8,7 +8,7 @@
 -[结业项目仓库Wiki初始化&优雅使用]
 
 ## Simple-Life 简单生活
-- 简单生活(https://github.com/000Ken000/HiGitHub/wiki/Simple-Life)
+- [简单生活](https://github.com/000Ken000/HiGitHub/wiki/Simple-Life)
  - EDC防丢指南
  - 个人卫生
 
