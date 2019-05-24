@@ -10,7 +10,3 @@
 - [简单生活](https://github.com/000Ken000/HiGitHub/wiki/Simple-Life)
   * EDC防丢指南
   * 个人卫生
-
-## 周报很重要
-- [19w17](https://github.com/000Ken000/Share/wiki/19w17-weekly-report)
-- [19w16](https://github.com/000Ken000/Share/wiki/19w16-weekly-report)
